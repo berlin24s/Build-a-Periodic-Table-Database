@@ -9,3 +9,8 @@ Search by atomic number:
 ./element.sh H
 ./element.sh Hydrogen
 ```
+
+## Project files
+
+- `element.sh`: searches for a chemical element.
+- `periodic_table.sql`: rebuilds the PostgreSQL database.
